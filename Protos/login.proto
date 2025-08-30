@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+service ServicioLogin {
+  rpc Login (SolicitudLogin) returns (RespuestaLogin);
+}
+
+message SolicitudLogin {
+  string usuario = 1;
+  string contrasena = 2;
+
+}
+
+message RespuestaLogin {
+  bool exito = 1;
+  string token = 2;
+}
+
+service Autentificacion{
+  rpc ObtenerNumeroAleatorio (stream SolicitudNumero) returns (stream RespuestaNumero);
+}
+
+message SolicitudNumero{
+  int32 numero_solicitud = 1;
+}
+
+message RespuestaNumero{
+  int32 randomNumero = 1;
+  bool verificado = 2;
+}
+
+service EnvioMessage{
+  rpc EnviarMensaje (Empty) returns (RespuestaMensaje);
+}
+
+message Empty{}
+
+message RespuestaMensaje{
+  string message = 1;
+}

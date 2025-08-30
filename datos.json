@@ -1,0 +1,22 @@
+[
+    {
+        "correo": "usuario1@ups.com",
+        "contraseña": "1234"
+    },
+    {
+        "correo": "usuario2@ups.com",
+        "contraseña": "1234"
+    },
+    {
+        "correo": "usuario3@ups.com",
+        "contraseña": "1234"
+    },
+    {
+        "correo": "usuario4@ups.com",
+        "contraseña": "1234"
+    },
+    {
+        "correo": "usuario5@ups.com",
+        "contraseña": "1234"
+    }
+]
